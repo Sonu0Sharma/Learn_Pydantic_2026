@@ -1,0 +1,7 @@
+[project]
+name = "learn-pydantic-2026"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "pydantic[email]>=2.14.4",
+]
