@@ -9,8 +9,19 @@ A sequence of nine Python scripts where I practiced Pydantic v2 schemas, data va
   <img src="https://img.shields.io/badge/license-MIT-green" alt="MIT License" />
 </p>
 
-| [💻 GitHub](https://github.com/Sonu0Sharma/Learn_Pydantic_2026) |
-|---|
+<table>
+  <thead>
+    <tr>
+      <th colspan="2">Link Matrix</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>GitHub</td>
+      <td><a href="https://github.com/Sonu0Sharma/Learn_Pydantic_2026">https://github.com/Sonu0Sharma/Learn_Pydantic_2026</a></td>
+    </tr>
+  </tbody>
+</table>
 
 > **Context:** This repository documents my hands-on exploration of Pydantic v2 while learning FastAPI. The focus is on building familiarity through practice — the code here reflects a learning process, not a finished product.
 
