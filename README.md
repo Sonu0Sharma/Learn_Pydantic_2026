@@ -3,7 +3,7 @@
 A sequence of nine Python scripts where I practiced Pydantic v2 schemas, data validation, custom validators, nested models, and serialization.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/status-learning-yellow" alt="Status: Learning" />
+  <img src="https://img.shields.io/badge/level-foundation-orange" alt="Level: Foundation" />
   <img src="https://img.shields.io/badge/Python-3.12-blue" alt="Python 3.12" />
   <img src="https://img.shields.io/badge/Pydantic-2.14.4-E92063" alt="Pydantic 2.14.4" />
   <img src="https://img.shields.io/badge/license-MIT-green" alt="MIT License" />
