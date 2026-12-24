@@ -20,6 +20,14 @@ A sequence of nine Python scripts where I practiced Pydantic v2 schemas, data va
       <td>GitHub</td>
       <td><a href="https://github.com/Sonu0Sharma/Learn_Pydantic_2026">https://github.com/Sonu0Sharma/Learn_Pydantic_2026</a></td>
     </tr>
+    <tr>
+      <td>Blog (Part 1)</td>
+      <td><a href="https://medium.com/@sonusharmaofficial01mail/pydantic-the-origin-roots-02148e49e025">https://medium.com/@sonusharmaofficial01mail/pydantic-the-origin-roots-02148e49e025</a></td>
+    </tr>
+    <tr>
+      <td>Blog (Part 2)</td>
+      <td><a href="https://medium.com/@sonusharmaofficial01mail/pydantic-foundation-basemodel-validators-nested-models-serialization-part-2-0e6075737d67">https://medium.com/@sonusharmaofficial01mail/pydantic-foundation-basemodel-validators-nested-models-serialization-part-2-0e6075737d67</a></td>
+    </tr>
   </tbody>
 </table>
 
@@ -52,6 +60,7 @@ A sequence of nine Python scripts where I practiced Pydantic v2 schemas, data va
 
 ```text
 .
+├── assets/                          # Diagrams and visuals from the Medium series
 ├── L1_why_pydantic.py               # Manual checks vs. scalable validation
 ├── L2_pydantic_type_validation.py   # Basic BaseModel and dict unpacking
 ├── L3_pydantic_optional_feilds.py   # Optional fields, defaults, coercion
